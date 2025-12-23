@@ -21,7 +21,8 @@ builder.Services.AddCors(options =>
 {
     options.AddPolicy("OnlyAllowed", policy =>
     {
-        policy.WithOrigins(allowedOrigins)
+        policy.WithOrigins//(allowedOrigins)
+            .AllowAnyOrigin()
             .AllowAnyHeader()
             .AllowAnyMethod();
     });
