@@ -10,7 +10,7 @@
         }
       ],
       "UpstreamPathTemplate": "/api/identity/{path}",
-      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE", "PATCH" ]
+      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS" ]
     },
     {
       "DownstreamPathTemplate": "/api/{path}",
@@ -22,7 +22,7 @@
         }
       ],
       "UpstreamPathTemplate": "/api/business/{path}",
-      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE", "PATCH" ]
+      "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS" ]
     }
   ],
   "GlobalConfiguration": {
